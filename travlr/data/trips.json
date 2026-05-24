@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Ocean View Escape",
+    "length": "7 nights",
+    "start": "2026-06-15",
+    "resort": "Hawaii Resort",
+    "perPerson": "$1200",
+    "image": "images/sea-sound.jpg",
+    "description": "Enjoy beautiful ocean views and relaxing beaches."
+  },
+  {
+    "name": "Mountain Adventure",
+    "length": "5 nights",
+    "start": "2026-07-10",
+    "resort": "Rocky Mountain Lodge",
+    "perPerson": "$950",
+    "image": "images/rooms.png",
+    "description": "Experience hiking and mountain exploration."
+  },
+  {
+    "name": "City Lights Tour",
+    "length": "3 nights",
+    "start": "2026-08-01",
+    "resort": "Downtown Hotel",
+    "perPerson": "$700",
+    "image": "images/food.png",
+    "description": "Discover exciting nightlife and city attractions."
+  }
+]
