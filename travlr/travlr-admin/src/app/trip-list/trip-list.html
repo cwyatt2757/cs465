@@ -1,0 +1,42 @@
+<div class="container mt-4">
+  <h2>Travlr Trips</h2>
+
+  <app-add-trip (tripAdded)="loadTrips()"></app-add-trip>
+
+  <div *ngIf="selectedTrip" class="card mb-4">
+    <div class="card-body">
+      <h3>Edit Trip</h3>
+
+      <form (ngSubmit)="updateTrip()">
+        <input class="form-control mb-2" name="editCode" [(ngModel)]="selectedTrip.code" placeholder="Code" required>
+        <input class="form-control mb-2" name="editName" [(ngModel)]="selectedTrip.name" placeholder="Name" required>
+        <input class="form-control mb-2" name="editLength" [(ngModel)]="selectedTrip.length" placeholder="Length" required>
+        <input class="form-control mb-2" name="editStart" [(ngModel)]="selectedTrip.start" placeholder="Start Date" required>
+        <input class="form-control mb-2" name="editResort" [(ngModel)]="selectedTrip.resort" placeholder="Resort" required>
+        <input class="form-control mb-2" name="editPerPerson" [(ngModel)]="selectedTrip.perPerson" placeholder="Price Per Person" required>
+        <input class="form-control mb-2" name="editImage" [(ngModel)]="selectedTrip.image" placeholder="Image Path">
+        <textarea class="form-control mb-2" name="editDescription" [(ngModel)]="selectedTrip.description" placeholder="Description"></textarea>
+
+        <button class="btn btn-success me-2" type="submit">Update Trip</button>
+        <button class="btn btn-secondary" type="button" (click)="cancelEdit()">Cancel</button>
+      </form>
+    </div>
+  </div>
+
+  <p>Total trips loaded: {{ trips.length }}</p>
+
+  <div *ngIf="trips.length === 0">
+    No trips found.
+  </div>
+
+<div *ngFor="let trip of trips" class="mb-3">
+  <app-trip-card [trip]="trip"></app-trip-card>
+
+  <button class="btn btn-warning me-2" type="button" (click)="selectTrip(trip)">
+    Edit
+  </button>
+
+  <button class="btn btn-danger" type="button" (click)="deleteTrip(trip.code)">
+    Delete
+  </button>
+</div>

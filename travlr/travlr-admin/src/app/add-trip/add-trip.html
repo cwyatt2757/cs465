@@ -1,0 +1,18 @@
+<div class="card mb-4">
+  <div class="card-body">
+    <h3>Add Trip</h3>
+
+    <form (ngSubmit)="addTrip()">
+      <input class="form-control mb-2" name="code" [(ngModel)]="newTrip.code" placeholder="Code" required>
+      <input class="form-control mb-2" name="name" [(ngModel)]="newTrip.name" placeholder="Name" required>
+      <input class="form-control mb-2" name="length" [(ngModel)]="newTrip.length" placeholder="Length" required>
+      <input class="form-control mb-2" name="start" [(ngModel)]="newTrip.start" placeholder="Start Date" required>
+      <input class="form-control mb-2" name="resort" [(ngModel)]="newTrip.resort" placeholder="Resort" required>
+      <input class="form-control mb-2" name="perPerson" [(ngModel)]="newTrip.perPerson" placeholder="Price Per Person" required>
+      <input class="form-control mb-2" name="image" [(ngModel)]="newTrip.image" placeholder="Image Path">
+      <textarea class="form-control mb-2" name="description" [(ngModel)]="newTrip.description" placeholder="Description"></textarea>
+
+      <button class="btn btn-primary" type="submit">Add Trip</button>
+    </form>
+  </div>
+</div>
